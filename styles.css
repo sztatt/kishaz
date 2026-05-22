@@ -1,0 +1,599 @@
+:root {
+  --ink: #17211d;
+  --muted: #5b6b62;
+  --paper: #fbfaf5;
+  --soft: #eef3ea;
+  --reed: #c8a45d;
+  --lake: #2f7f8f;
+  --pine: #244f3f;
+  --clay: #b5654a;
+  --white: #ffffff;
+  --shadow: 0 22px 60px rgba(23, 33, 29, 0.14);
+  --radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 14px clamp(18px, 4vw, 56px);
+  background: rgba(251, 250, 245, 0.93);
+  border-bottom: 1px solid rgba(23, 33, 29, 0.1);
+  backdrop-filter: blur(16px);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  min-width: 220px;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--white);
+  background: var(--pine);
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.brand strong,
+.brand small {
+  display: block;
+}
+
+.brand small {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.main-nav a {
+  min-height: 40px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.94rem;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: var(--ink);
+  background: var(--soft);
+}
+
+.hero {
+  position: relative;
+  min-height: calc(100vh - 73px);
+  display: flex;
+  align-items: center;
+  padding: clamp(44px, 8vw, 96px) clamp(20px, 7vw, 92px);
+  overflow: hidden;
+}
+
+.hero-media {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(23, 33, 29, 0.78), rgba(23, 33, 29, 0.34) 48%, rgba(23, 33, 29, 0.08)),
+    url("assets/kis-haz-kutyabarat-main.png") center/cover;
+}
+
+.hero-content {
+  position: relative;
+  width: min(760px, 100%);
+  color: var(--white);
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--reed);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  overflow-wrap: anywhere;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.08;
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(3rem, 7vw, 6.8rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 4rem);
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+.hero-lead {
+  max-width: 680px;
+  margin: 20px 0 28px;
+  font-size: clamp(1.08rem, 2vw, 1.42rem);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.hero-actions,
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 48px;
+  padding: 12px 18px;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+.button svg,
+.social-card svg,
+.quick-facts svg,
+.check-list svg {
+  width: 19px;
+  height: 19px;
+  flex: 0 0 auto;
+}
+
+.button.primary {
+  color: var(--ink);
+  background: var(--reed);
+}
+
+.button.ghost {
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.button.secondary {
+  color: var(--pine);
+  border-color: rgba(36, 79, 63, 0.25);
+  background: var(--soft);
+}
+
+.button.full {
+  width: 100%;
+}
+
+.quick-facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: rgba(23, 33, 29, 0.12);
+  border-block: 1px solid rgba(23, 33, 29, 0.12);
+}
+
+.quick-facts article {
+  min-height: 170px;
+  padding: 28px;
+  background: var(--white);
+}
+
+.quick-facts svg {
+  color: var(--lake);
+  margin-bottom: 18px;
+}
+
+.quick-facts strong,
+.quick-facts span {
+  display: block;
+}
+
+.quick-facts strong {
+  font-size: 1.25rem;
+}
+
+.quick-facts span {
+  color: var(--muted);
+}
+
+.split-section,
+.facebook-section,
+.booking-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.82fr);
+  gap: clamp(28px, 6vw, 76px);
+  align-items: center;
+  padding: clamp(54px, 8vw, 100px) clamp(20px, 7vw, 92px);
+}
+
+.split-section p,
+.facebook-section p,
+.booking-hero p,
+.page-hero p {
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.photo-stack {
+  display: grid;
+  grid-template-columns: 0.72fr 1fr;
+  gap: 14px;
+  align-items: end;
+}
+
+.photo-stack img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.photo-stack img:first-child {
+  height: 320px;
+}
+
+.reviews-band {
+  padding: clamp(54px, 8vw, 96px) clamp(20px, 7vw, 92px);
+  background: #e7efe9;
+}
+
+.section-heading {
+  max-width: 780px;
+  margin-bottom: 30px;
+}
+
+.section-heading p {
+  color: var(--muted);
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.review-card,
+.attraction-card,
+.booking-form,
+.booking-aside,
+.social-card {
+  border: 1px solid rgba(23, 33, 29, 0.11);
+  border-radius: var(--radius);
+  background: var(--white);
+  box-shadow: 0 14px 40px rgba(23, 33, 29, 0.08);
+}
+
+.review-card {
+  padding: 26px;
+}
+
+.stars {
+  color: var(--reed);
+  letter-spacing: 0;
+  margin-bottom: 12px;
+}
+
+.facebook-section {
+  background: var(--pine);
+  color: var(--white);
+}
+
+.facebook-section p {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.social-card {
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  padding: 30px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.social-card svg {
+  width: 38px;
+  height: 38px;
+  color: #1877f2;
+}
+
+.social-card span {
+  color: var(--muted);
+}
+
+.page-hero,
+.booking-hero {
+  padding: clamp(54px, 9vw, 120px) clamp(20px, 7vw, 92px);
+}
+
+.page-hero {
+  color: var(--white);
+  background:
+    linear-gradient(90deg, rgba(23, 33, 29, 0.8), rgba(23, 33, 29, 0.42)),
+    url("assets/kis-haz-9613293406.jpg") center/cover;
+}
+
+.page-hero p {
+  max-width: 720px;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.attraction-layout {
+  padding: clamp(40px, 7vw, 86px) clamp(20px, 7vw, 92px);
+}
+
+.attraction-card {
+  overflow: hidden;
+}
+
+.attraction-card:not(.featured) {
+  padding: 24px;
+}
+
+.attraction-card.featured {
+  display: grid;
+  grid-template-columns: 0.9fr 1fr;
+  margin-bottom: 18px;
+}
+
+.attraction-card.featured img {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  object-fit: cover;
+}
+
+.attraction-card.featured div {
+  padding: 34px;
+}
+
+.distance {
+  display: inline-flex;
+  margin-bottom: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: var(--pine);
+  background: var(--soft);
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.attraction-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.source-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  padding: 22px clamp(20px, 7vw, 92px) 70px;
+}
+
+.source-strip p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.source-strip a {
+  color: var(--lake);
+  font-weight: 800;
+}
+
+.booking-hero {
+  background: var(--soft);
+}
+
+.booking-hero div {
+  max-width: 850px;
+}
+
+.booking-form,
+.booking-aside {
+  padding: 28px;
+}
+
+.booking-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.booking-form label {
+  display: grid;
+  gap: 7px;
+  color: var(--muted);
+  font-weight: 800;
+}
+
+.booking-form input {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid rgba(23, 33, 29, 0.2);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+
+.booking-form .button {
+  grid-column: span 2;
+}
+
+.check-list {
+  display: grid;
+  gap: 13px;
+  padding: 0;
+  margin: 22px 0;
+  list-style: none;
+}
+
+.check-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.check-list svg {
+  color: var(--lake);
+  margin-top: 3px;
+}
+
+.contact-box {
+  display: grid;
+  gap: 8px;
+  padding: 18px;
+  border-radius: var(--radius);
+  background: var(--soft);
+}
+
+.contact-box span {
+  color: var(--muted);
+}
+
+.contact-box a {
+  color: var(--pine);
+  font-weight: 800;
+}
+
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px clamp(20px, 7vw, 92px);
+  color: rgba(255, 255, 255, 0.78);
+  background: var(--ink);
+}
+
+.site-footer strong,
+.site-footer span {
+  display: block;
+}
+
+.site-footer a {
+  color: var(--white);
+  font-weight: 700;
+}
+
+@media (max-width: 980px) {
+  .quick-facts,
+  .review-grid,
+  .attraction-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .split-section,
+  .facebook-section,
+  .booking-layout,
+  .attraction-card.featured {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .site-header,
+  .site-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .main-nav {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .hero {
+    min-height: 760px;
+    align-items: flex-end;
+  }
+
+  .hero-media {
+    background:
+      linear-gradient(0deg, rgba(23, 33, 29, 0.86), rgba(23, 33, 29, 0.36) 64%, rgba(23, 33, 29, 0.14)),
+      url("assets/kis-haz-kutyabarat-main.png") center/cover;
+  }
+
+  .quick-facts,
+  .review-grid,
+  .attraction-grid,
+  .booking-form {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-form .button {
+    grid-column: auto;
+  }
+
+  .photo-stack {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-stack img,
+  .photo-stack img:first-child {
+    height: 280px;
+  }
+}

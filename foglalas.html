@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Foglalás indítása a Kis-Ház Vendégház Agárd oldaláról, Szallas.hu átirányítással.">
+    <title>Foglalás | Kis-Ház Vendégház Agárd</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Kis-Ház Vendégház főoldal">
+        <span class="brand-mark">KH</span>
+        <span>
+          <strong>Kis-Ház Vendégház</strong>
+          <small>Agárd, Tél utca 33.</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Fő navigáció">
+        <a href="index.html">Vendégház</a>
+        <a href="latnivalok.html">Látnivalók</a>
+        <a class="active" href="foglalas.html">Foglalás</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="booking-hero">
+        <div>
+          <p class="eyebrow">Foglalás</p>
+          <h1>Válassz dátumot, majd irány a Szallas.hu</h1>
+          <p>A gomb a Szallas.hu keresésére visz át a Kis-Ház Vendégház Agárd névvel. Ha a pontos adatlap éppen nem jelenik meg, a Szallas.hu találati oldalon érdemes a vendégház nevére vagy az agárdi Tél utcára keresni.</p>
+        </div>
+      </section>
+
+      <section class="booking-layout">
+        <form class="booking-form" id="bookingForm">
+          <label>
+            Érkezés
+            <input type="date" name="checkin" required>
+          </label>
+          <label>
+            Távozás
+            <input type="date" name="checkout" required>
+          </label>
+          <label>
+            Felnőttek
+            <input type="number" name="adults" min="1" max="5" value="2" required>
+          </label>
+          <label>
+            Gyerekek
+            <input type="number" name="children" min="0" max="4" value="0">
+          </label>
+          <button class="button primary full" type="submit"><i data-lucide="external-link"></i> Foglalás indítása</button>
+          <a class="button secondary full" href="https://szallas.hu/kereses?q=Kis-H%C3%A1z%20Vend%C3%A9gh%C3%A1z%20Ag%C3%A1rd" target="_blank" rel="noopener"><i data-lucide="search"></i> Megnyitás dátum nélkül</a>
+        </form>
+
+        <aside class="booking-aside">
+          <h2>Miért jó választás?</h2>
+          <ul class="check-list">
+            <li><i data-lucide="check"></i> 4-5 fős, külön használható nyaraló</li>
+            <li><i data-lucide="check"></i> Zárt kert grillezéshez és pihenéshez</li>
+            <li><i data-lucide="check"></i> Kutyabarát, nyugodt környezet</li>
+            <li><i data-lucide="check"></i> Velencei-tó pár perc sétára</li>
+          </ul>
+          <div class="contact-box">
+            <span>Közvetlen kapcsolat</span>
+            <a href="tel:+36308903033">+36 30 890 3033</a>
+            <a href="https://www.facebook.com/agardinyaralo.telutca/?locale=hu_HU" target="_blank" rel="noopener">Facebook üzenet</a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Kis-Ház Vendégház Agárd</strong>
+        <span>2484 Agárd, Tél utca 33.</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://szallas.hu/kereses?q=Kis-H%C3%A1z%20Vend%C3%A9gh%C3%A1z%20Ag%C3%A1rd" target="_blank" rel="noopener">Szallas.hu</a>
+        <a href="https://www.facebook.com/agardinyaralo.telutca/?locale=hu_HU" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </footer>
+  </body>
+</html>
